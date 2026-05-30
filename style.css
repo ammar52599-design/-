@@ -1,0 +1,231 @@
+@import url('https://fonts.googleapis.com/css2?family=Estedad:wght@100..900&display=swap');
+
+*{
+    font-family: 'Estedad', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header{
+    background-color: #ffffff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    width: 100%;
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 999;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+}
+
+.logo{
+    text-decoration: none;
+    color: rgb(65, 19, 1);
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 1.5em;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: rgb(65, 19, 1);
+    font-size: 1.1em;
+    font-weight: 500;
+    padding-right: 20px;
+    transition: 0.3s;
+}
+
+.navigation a:hover{
+    color: rgb(255, 145, 1);
+}
+
+section {
+    padding: 80px 10%;
+}
+
+/* البانر الرئيسي */
+.main{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.6)), url(images/Gemini_Generated_Image_w2eeew2eeew2eeew.png) no-repeat; 
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+.main-content {
+    max-width: 600px;
+}
+
+.main h2{
+    color: rgb(75, 43, 1);
+    font-size: 2.5em;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.main h2 span{
+    color: rgb(139, 93, 7);
+    font-size: 0.8em;
+    font-weight: 600;
+}
+
+.main h3 {
+    font-size: 1.3em;
+    margin: 20px 0;
+    color: #555;
+    font-weight: 400;
+}
+
+.main-btn {
+    display: inline-block;
+    background-color: rgb(65, 19, 1);
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background-color: rgb(255, 145, 1);
+    transform: scale(1.05);
+}
+
+/* العناوين المشتركة */
+.title {
+    text-align: center;
+    font-size: 2em;
+    color: rgb(65, 19, 1);
+    margin-bottom: 40px;
+    position: relative;
+}
+
+/* الكروت والتنسيق الشبكي */
+.content {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    background-color: #fff;
+    width: 300px;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.card .icon {
+    font-size: 2.5em;
+    color: rgb(139, 93, 7);
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: rgb(65, 19, 1);
+    margin-bottom: 15px;
+}
+
+.card h4 {
+    color: #666;
+    margin-top: 10px;
+    font-size: 0.95em;
+}
+
+.card p {
+    color: #777;
+    font-size: 0.9em;
+    line-height: 1.6;
+}
+
+.price-tag {
+    background-color: #fdf5e6;
+    color: rgb(65, 19, 1) !important;
+    font-weight: 700;
+    padding: 5px 10px;
+    border-radius: 5px;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+/* كارت من أنا */
+.about-me-card {
+    width: 150%;
+    max-width: 800px;
+    text-align: right;
+}
+
+/* قسم الاتصال */
+.contact-card a {
+    color: #777;
+    text-decoration: none;
+}
+
+/* الفوتر الاحترافي */
+footer {
+    background-color: rgb(34, 10, 1);
+    color: #fff;
+    text-align: center;
+    padding: 40px 0 20px 0;
+    margin-top: 50px;
+}
+
+.footer-content h3 {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+    color: rgb(255, 145, 1);
+}
+
+.footer-content p {
+    font-size: 1em;
+    color: #ccc;
+    max-width: 600px;
+    margin: 0 auto 20px auto;
+}
+
+.footer-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.footer-links a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: rgb(255, 145, 1);
+}
+
+.footer-bottom {
+    background-color: rgb(20, 5, 0);
+    padding: 15px 0;
+    font-size: 0.85em;
+    color: #aaa;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
